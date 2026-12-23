@@ -1,0 +1,5 @@
+*.exe
+main
+hotel_service_demo
+data/admin.txt
+data/invoice_*.txt
